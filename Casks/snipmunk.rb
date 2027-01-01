@@ -1,6 +1,6 @@
 cask "snipmunk" do
-  version "1.1.3"
-  sha256 "aa88c3869c69221dbf562eaa5da91014f4a933023f91e6ce832f22195784506f"
+  version "1.1.4"
+  sha256 "5def8ac80662c954b636a02c7cdc2f8e254ccc0182f2c4380c0490f7939f9838"
 
   url "https://snipmunk.app/desktop/#{version}/Snipmunk_#{version}_universal.dmg"
   name "Snipmunk"
